@@ -1,0 +1,181 @@
+[en-us]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS is an open-source, self-hosted DNS resolver and ad blocker written in Rust that filters network traffic per device and explains why each request is allowed or blocked."
+release_note = "Bundles telltaledns v0.8.1-01 packed from source"
+important    = "Runs as application user telltaledns. On the first install, find the setup token in the Start Log. See MANUAL from the menu"
+
+[de-de]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS ist ein quelloffener, selbstgehosteter DNS-Resolver und Werbeblocker in Rust, der den Netzwerkverkehr pro Gerät filtert und erklärt, warum jede Anfrage zugelassen oder blockiert wird."
+release_note = "Enthält telltaledns v0.8.1-01, aus dem Quellcode kompiliert"
+important    = "Wird als Anwendungsbenutzer telltaledns ausgeführt. Bei der Erstinstallation finden Sie das Setup-Token im Startprotokoll. Siehe MANUAL im Menü"
+
+[es-es]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS es un solucionador de DNS y bloqueador de anuncios de código abierto y autoalojado, escrito en Rust, que filtra el tráfico de red por dispositivo y explica por qué se permite o bloquea cada solicitud."
+release_note = "Incluye telltaledns v0.8.1-01 empaquetado desde el código fuente"
+important    = "Se ejecuta como el usuario de aplicación telltaledns. En la primera instalación, busque el token de configuración en el registro de inicio. Consulte MANUAL en el menú"
+
+[fr-fr]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS est un résolveur DNS et bloqueur de publicités open source et auto-hébergé, écrit en Rust, qui filtre le trafic réseau par appareil et explique pourquoi chaque requête est autorisée ou bloquée."
+release_note = "Intègre telltaledns v0.8.1-01 compilé depuis les sources"
+important    = "S'exécute en tant qu'utilisateur d'application telltaledns. Lors de la première installation, recherchez le jeton de configuration dans le journal de démarrage. Voir MANUAL dans le menu"
+
+[hu-hu]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "A TelltaleDNS egy nyílt forráskódú, saját szerveren futtatható, Rust nyelven írt DNS-feloldó és reklámblokkoló, amely eszközönként szűri a hálózati forgalmat, és megmagyarázza, miért engedélyezett vagy blokkolt az egyes kérések."
+release_note = "Tartalmazza a forráskódból csomagolt telltaledns v0.8.1-01 verziót"
+important    = "A telltaledns alkalmazásfelhasználóként fut. Az első telepítéskor a beállítási tokent az indítási naplóban találja. Lásd a MANUAL menüpontot"
+
+[it-it]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS è un resolver DNS e ad blocker open-source e self-hosted scritto in Rust che filtra il traffico di rete per dispositivo e spiega perché ogni richiesta viene consentita o bloccata."
+release_note = "Include telltaledns v0.8.1-01 compilato dal codice sorgente"
+important    = "Viene eseguito come utente dell'applicazione telltaledns. Alla prima installazione, trova il token di configurazione nel registro di avvio. Vedi MANUAL dal menu"
+
+[ja-jp]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS は、Rust で書かれたオープンソースのセルフホスト型 DNS リゾルバ兼広告ブロッカーです。デバイスごとにネットワークトラフィックをフィルタリングし、各リクエストが許可またはブロックされた理由を説明します。"
+release_note = "ソースからパッケージ化された telltaledns v0.8.1-01 を同梱"
+important    = "アプリケーションユーザー telltaledns として実行されます。初回インストール時は、開始ログでセットアップトークンを確認してください。メニューの MANUAL を参照してください"
+
+[ko-kr]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS는 Rust로 작성된 오픈 소스 자체 호스팅 DNS 리졸버 및 광고 차단기로, 기기별로 네트워크 트래픽을 필터링하고 각 요청이 허용되거나 차단된 이유를 설명합니다."
+release_note = "소스에서 패키징된 telltaledns v0.8.1-01 포함"
+important    = "애플리케이션 사용자 telltaledns로 실행됩니다. 첫 설치 시 시작 로그에서 설정 토큰을 확인하세요. 메뉴의 MANUAL을 참조하세요"
+
+[pl-pl]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS to otwartoźródłowy, hostowany samodzielnie resolver DNS i bloker reklam napisany w języku Rust, który filtruje ruch sieciowy dla każdego urządzenia i wyjaśnia, dlaczego każde żądanie zostało dozwolone lub zablokowane."
+release_note = "Zawiera telltaledns v0.8.1-01 spakowany ze źródeł"
+important    = "Działa jako użytkownik aplikacji telltaledns. Przy pierwszej instalacji znajdź token konfiguracyjny w dzienniku uruchamiania. Zobacz MANUAL w menu"
+
+[pt-pt]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "O TelltaleDNS é um resolvedor de DNS e bloqueador de anúncios de código aberto e auto-hospedado, escrito em Rust, que filtra o tráfego de rede por dispositivo e explica o motivo pelo qual cada pedido é permitido ou bloqueado."
+release_note = "Inclui o telltaledns v0.8.1-01 empacotado a partir do código-fonte"
+important    = "Executa como utilizador da aplicação telltaledns. Na primeira instalação, encontre o token de configuração no registo de arranque. Consulte MANUAL no menu"
+
+[ru-ru]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS — это DNS-резолвер и блокировщик рекламы с открытым исходным кодом для самостоятельного размещения, написанный на Rust, который фильтрует сетевой трафик для каждого устройства и объясняет, почему каждый запрос разрешён или заблокирован."
+release_note = "Включает telltaledns v0.8.1-01, собранный из исходного кода"
+important    = "Запускается от имени пользователя приложения telltaledns. При первой установке найдите токен настройки в журнале запуска. См. MANUAL в меню"
+
+[tr-tr]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS, Rust ile yazılmış açık kaynaklı ve kendi sunucunuzda barındırabileceğiniz bir DNS çözümleyici ve reklam engelleyicidir; ağ trafiğini cihaz bazında filtreler ve her isteğin neden izin verildiğini veya engellendiğini açıklar."
+release_note = "Kaynak kodundan paketlenmiş telltaledns v0.8.1-01 sürümünü içerir"
+important    = "Uygulama kullanıcısı telltaledns olarak çalışır. İlk kurulumda kurulum belirtecini Başlangıç Günlüğü'nde bulun. Menüden MANUAL bölümüne bakın"
+
+[zh-cn]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS 是一款使用 Rust 编写的开源自托管 DNS 解析器和广告拦截器，可按设备过滤网络流量，并解释每个请求被允许或拦截的原因。"
+release_note = "内置从源码打包的 telltaledns v0.8.1-01"
+important    = "以应用程序用户 telltaledns 身份运行。首次安装时，请在启动日志中查找设置令牌。请参阅菜单中的 MANUAL"
+
+[zh-hk]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS 是一款使用 Rust 編寫的開源自我託管 DNS 解析器及廣告攔截器，可按裝置過濾網絡流量，並解釋每個請求被允許或攔截的原因。"
+release_note = "內置從原始碼打包的 telltaledns v0.8.1-01"
+important    = "以應用程式用戶 telltaledns 身份執行。首次安裝時，請在啟動日誌中尋找設定權杖。請參閱選單中的 MANUAL"
+
+[cs-cz]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS je open-source, samostatně hostovaný DNS resolver a blokátor reklam napsaný v jazyce Rust, který filtruje síťový provoz podle zařízení a vysvětluje, proč je každý požadavek povolen nebo zablokován."
+release_note = "Obsahuje telltaledns v0.8.1-01 zabalený ze zdrojového kódu"
+important    = "Běží jako uživatel aplikace telltaledns. Při první instalaci najděte instalační token v protokolu spuštění. Viz MANUAL v nabídce"
+
+[da-dk]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS er en open source, selvhostet DNS-resolver og annonceblokering skrevet i Rust, der filtrerer netværkstrafik pr. enhed og forklarer, hvorfor hver anmodning tillades eller blokeres."
+release_note = "Indeholder telltaledns v0.8.1-01 pakket fra kildekode"
+important    = "Kører som applikationsbrugeren telltaledns. Ved første installation findes opsætningstokenet i startloggen. Se MANUAL i menuen"
+
+[nl-nl]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS is een open-source, zelfgehoste DNS-resolver en advertentieblokkering geschreven in Rust die netwerkverkeer per apparaat filtert en uitlegt waarom elk verzoek wordt toegestaan of geblokkeerd."
+release_note = "Bevat telltaledns v0.8.1-01 gebouwd vanuit broncode"
+important    = "Wordt uitgevoerd als applicatiegebruiker telltaledns. Vind bij de eerste installatie het instellingstoken in het startlogboek. Zie MANUAL in het menu"
+
+[nb-no]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS er en åpen kildekode, selvhostet DNS-oppslager og annonseblokkerer skrevet i Rust som filtrerer nettverkstrafikk per enhet og forklarer hvorfor hver forespørsel tillates eller blokkeres."
+release_note = "Inkluderer telltaledns v0.8.1-01 pakket fra kildekode"
+important    = "Kjører som applikasjonsbrukeren telltaledns. Ved første installasjon finner du oppsettokenet i oppstartsloggen. Se MANUAL i menyen"
+
+[sv-se]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS är en DNS-resolver och annonsblockerare med öppen källkod för egen drift, skriven i Rust, som filtrerar nätverkstrafik per enhet och förklarar varför varje begäran tillåts eller blockeras."
+release_note = "Innehåller telltaledns v0.8.1-01 paketerad från källkod"
+important    = "Körs som applikationsanvändaren telltaledns. Vid första installationen hittar du installationstoken i startloggen. Se MANUAL i menyn"
+
+[el-gr]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "Το TelltaleDNS είναι ένα ανοιχτού κώδικα, αυτο-φιλοξενούμενο πρόγραμμα επίλυσης DNS και αποκλεισμού διαφημίσεων γραμμένο σε Rust, το οποίο φιλτράρει την κίνηση δικτύου ανά συσκευή και εξηγεί γιατί κάθε αίτημα επιτρέπεται ή αποκλείεται."
+release_note = "Περιλαμβάνει το telltaledns v0.8.1-01 πακεταρισμένο από τον πηγαίο κώδικα"
+important    = "Εκτελείται ως χρήστης εφαρμογής telltaledns. Κατά την πρώτη εγκατάσταση, βρείτε το διακριτικό ρύθμισης στο αρχείο καταγραφής εκκίνησης. Δείτε το MANUAL από το μενού"
+
+[ro-ro]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS este un rezolvator DNS și blocator de reclame open-source, găzduit propriu, scris în Rust, care filtrează traficul de rețea per dispozitiv și explică de ce fiecare cerere este permisă sau blocată."
+release_note = "Include telltaledns v0.8.1-01 împachetat din codul sursă"
+important    = "Rulează ca utilizator de aplicație telltaledns. La prima instalare, găsiți tokenul de configurare în jurnalul de pornire. Consultați MANUAL din meniu"
+
+[th-th]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS คือตัวแปลงชื่อโดเมน DNS และตัวบล็อกโฆษณาแบบโอเพนซอร์สที่โฮสต์เองได้ เขียนด้วยภาษา Rust ซึ่งกรองทราฟฟิกเครือข่ายแยกตามอุปกรณ์และอธิบายเหตุผลที่แต่ละคำขอได้รับอนุญาตหรือถูกบล็อก"
+release_note = "มาพร้อมกับ telltaledns v0.8.1-01 ที่แพ็กจากซอร์สโค้ด"
+important    = "ทำงานในฐานะผู้ใช้แอปพลิเคชัน telltaledns ในการติดตั้งครั้งแรก ให้ค้นหาโทเค็นการตั้งค่าในบันทึกการเริ่มต้น ดู MANUAL จากเมนู"
+
+[vi-vn]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS là trình phân giải DNS và chặn quảng cáo mã nguồn mở, tự lưu trữ được viết bằng Rust, giúp lọc lưu lượng mạng theo từng thiết bị và giải thích lý do mỗi yêu cầu được cho phép hoặc bị chặn."
+release_note = "Đóng gói kèm telltaledns v0.8.1-01 từ mã nguồn"
+important    = "Chạy với tư cách người dùng ứng dụng telltaledns. Trong lần cài đặt đầu tiên, hãy tìm mã thông báo thiết lập trong Nhật ký khởi động. Xem MANUAL từ menu"
+
+[id-id]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS adalah resolver DNS dan pemblokir iklan sumber terbuka yang di-host sendiri dan ditulis dalam Rust, yang menyaring lalu lintas jaringan per perangkat serta menjelaskan mengapa setiap permintaan diizinkan atau diblokir."
+release_note = "Menyertakan telltaledns v0.8.1-01 yang dikemas dari kode sumber"
+important    = "Berjalan sebagai pengguna aplikasi telltaledns. Pada instalasi pertama, temukan token penyiapan di Log Mulai. Lihat MANUAL dari menu"
+
+[ar-sa]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS هو محلل DNS ومانع إعلانات مفتوح المصدر وذاتي الاستضافة مكتوب بلغة Rust، يقوم بتصفية حركة مرور الشبكة لكل جهاز ويشرح سبب السماح بكل طلب أو حظره."
+release_note = "يتضمن حزمة telltaledns v0.8.1-01 المجمعة من الكود المصدري"
+important    = "يعمل كمستخدم التطبيق telltaledns. عند التثبيت الأول، ابحث عن رمز الإعداد في سجل البدء. راجع MANUAL من القائمة"
+
+[he-il]
+name = "TelltaleDNS"
+auth = "telltaledns"
+descript = "TelltaleDNS הוא מפענח DNS וחוסם פרסומות בקוד פתוח ובאירוח עצמי שנכתב ב-Rust, המסנן תעבורת רשת לפי מכשיר ומסביר מדוע כל בקשה מאושרת או נחסמת."
+release_note = "כולל את telltaledns v0.8.1-01 שנארז מקוד המקור"
+important    = "פועל כמשתמש היישום telltaledns. בהתקנה הראשונה, מצא את אסימון ההגדרה ביומן ההפעלה. ראה MANUAL בתפריט"
